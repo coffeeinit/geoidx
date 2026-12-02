@@ -1,3 +1,26 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/ci/coffeeinit/geoidx?workflow=ci.yml&variant=secondary&size=sm&mode=dark" />
+    <img alt="CI status" src="https://shieldcn.dev/github/ci/coffeeinit/geoidx?workflow=ci.yml&variant=secondary&size=sm&mode=light" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/release/coffeeinit/geoidx?variant=secondary&size=sm&mode=dark" />
+    <img alt="Latest release" src="https://shieldcn.dev/github/release/coffeeinit/geoidx?variant=secondary&size=sm&mode=light" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/license/coffeeinit/geoidx?variant=secondary&size=sm&mode=dark" />
+    <img alt="License" src="https://shieldcn.dev/github/license/coffeeinit/geoidx?variant=secondary&size=sm&mode=light" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/stars/coffeeinit/geoidx?variant=secondary&size=sm&mode=dark" />
+    <img alt="GitHub stars" src="https://shieldcn.dev/github/stars/coffeeinit/geoidx?variant=secondary&size=sm&mode=light" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/last-commit/coffeeinit/geoidx?variant=secondary&size=sm&mode=dark" />
+    <img alt="Last commit" src="https://shieldcn.dev/github/last-commit/coffeeinit/geoidx?variant=secondary&size=sm&mode=light" />
+  </picture>
+</p>
+
 # geoidx
 
 Hand-written geospatial index in pure Rust. Own geohash + grid algorithm.
