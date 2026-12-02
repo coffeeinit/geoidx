@@ -1,0 +1,31 @@
+[package]
+name = "geoidx"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+license = "MIT"
+authors = ["Jana"]
+repository = "https://github.com/coffeeinit/geoidx"
+homepage = "https://github.com/coffeeinit/geoidx"
+documentation = "https://docs.rs/geoidx"
+readme = "README.md"
+description = "Hand-written geospatial index in pure Rust: own geohash + grid, exact radius and k-nearest search. No H3, no S2, no C dependencies."
+keywords = ["geohash", "geospatial", "nearest-neighbor", "gis", "index"]
+categories = ["science::geo", "data-structures", "algorithms"]
+
+[features]
+default = []
+# Derive serde Serialize/Deserialize for Point, Hit and Precision.
+serde = ["dep:serde"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"], optional = true }
+
+[[bench]]
+name = "search"
+path = "src/bench.rs"
+harness = false
+
+[profile.release]
+lto = true
+codegen-units = 1
